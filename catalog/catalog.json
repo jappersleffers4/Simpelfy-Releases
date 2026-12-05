@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 2,
-  "generated": "2026-12-05T13:02:31Z",
+  "sequence": 3,
+  "generated": "2026-12-05T13:02:42Z",
   "products": [
     {
       "id": "clips",
@@ -106,6 +106,62 @@
           "url": "https://github.com/jappersleffers4/Simpelfy-Releases/releases/download/boost-v1.0.0/Simpelfy-Boost_1.0.0_x64-setup.exe",
           "size": 4197976,
           "sha256": "8a0158ce56199f0e6be76fe715af3339628d9cefb0cd5d84903b4ce20e9fe9e6",
+          "arch": "x64",
+          "notes": {
+            "nl": "",
+            "en": ""
+          },
+          "min_hub": ""
+        }
+      }
+    },
+    {
+      "id": "audio",
+      "name": "Simpelfy Audio",
+      "tagline": {
+        "nl": "Je microfoon, helder en stil. Lokaal verwerkt.",
+        "en": "Your microphone, clear and quiet. Processed locally."
+      },
+      "description": {
+        "nl": "Simpelfy Audio verwerkt je microfoon lokaal (ruisonderdrukking, gate, EQ, compressor, limiter) en geeft hem door als virtuele microfoon, met mixer, apparaten en automatische profielen.",
+        "en": "Simpelfy Audio processes your microphone locally (noise suppression, gate, EQ, compressor, limiter) and passes it on as a virtual microphone, with mixer, devices and automatic profiles."
+      },
+      "edition": "free",
+      "capabilities": [],
+      "status": "available",
+      "logo": "audio",
+      "requirements": {
+        "min_build": 0,
+        "arch": [
+          "x64"
+        ]
+      },
+      "detect": {
+        "uninstall_key": "Simpelfy Audio",
+        "main_exe": "SimpelfyAudio.exe",
+        "publisher": "Project Simpelfy",
+        "app_id": "app.simpelfy.audio",
+        "install_dir": "Simpelfy Audio"
+      },
+      "installer": {
+        "kind": "nsis",
+        "flags": []
+      },
+      "lifecycle": {
+        "single_instance": true,
+        "quit": "none",
+        "background": "hidden"
+      },
+      "uninstall": {
+        "keeps_user_data": true
+      },
+      "releases": {
+        "stable": {
+          "version": "1.1.1",
+          "date": "2026-12-05",
+          "url": "https://github.com/jappersleffers4/Simpelfy-Releases/releases/download/audio-v1.1.1/Simpelfy-Audio_1.1.1_x64-setup.exe",
+          "size": 3527569,
+          "sha256": "fccdb279690ff04c9699c9d27e16da54f20a0987a3906676809658421ddd972f",
           "arch": "x64",
           "notes": {
             "nl": "",
