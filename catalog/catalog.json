@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 5,
-  "generated": "2026-12-05T13:13:05Z",
+  "sequence": 6,
+  "generated": "2026-12-05T14:06:03Z",
   "hub": {
     "id": "hub",
     "name": "Simpelfy Hub",
@@ -35,15 +35,15 @@
     },
     "releases": {
       "stable": {
-        "version": "1.0.0",
+        "version": "1.0.1",
         "date": "2026-12-05",
-        "url": "https://github.com/jappersleffers4/Simpelfy-Releases/releases/download/hub-v1.0.0/Simpelfy-Hub_1.0.0_x64-setup.exe",
-        "size": 3764534,
-        "sha256": "9f1e2298e048ab8321d200b1b949bf8232363a19a3e65efb312b4b403be7bb6f",
+        "url": "https://github.com/jappersleffers4/Simpelfy-Releases/releases/download/hub-v1.0.1/Simpelfy-Hub_1.0.1_x64-setup.exe",
+        "size": 3764114,
+        "sha256": "81975b3639867d0c2fe228099f4f2a894b940e911fac4ea351bab4d6ac238ebc",
         "arch": "x64",
         "notes": {
-          "nl": "",
-          "en": ""
+          "nl": "Oplossing: de weergave kon na het verversen op 'Controleren…' blijven staan.",
+          "en": "Fix: the window could stay on 'Checking…' after a refresh."
         },
         "min_hub": ""
       }
