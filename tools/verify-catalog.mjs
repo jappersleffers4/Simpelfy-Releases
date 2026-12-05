@@ -31,8 +31,15 @@ const get = async (url) => {
   return Buffer.from(await r.arrayBuffer());
 };
 
-const served = await get(SERVED);
-const servedSig = (await get(SERVED + ".sig")).toString("utf8").trim();
+// GitHub serves a replaced release asset after a short delay (about 1-2 minutes): wait up to 5 minutes
+// until the served catalog is the committed one.
+let served, servedSig;
+for (let i = 0; i < 30; i++) {
+  served = await get(SERVED);
+  servedSig = (await get(SERVED + ".sig")).toString("utf8").trim();
+  if (served.equals(local) && servedSig === localSig) break;
+  await new Promise((r) => setTimeout(r, 10000));
+}
 served.equals(local) ? ok("gepubliceerde catalog.json = catalog/catalog.json") : fail("gepubliceerde catalog.json wijkt af van catalog/catalog.json");
 servedSig === localSig ? ok("gepubliceerde handtekening = catalog/catalog.json.sig") : fail("gepubliceerde handtekening wijkt af");
 
