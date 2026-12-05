@@ -1,0 +1,23 @@
+name: Catalogus controleren
+
+# Controleert de gepubliceerde catalogus en alle installers (handtekening, grootte, SHA-256).
+# Gebruikt geen geheimen: alleen de publieke sleutel van Simpelfy Hub.
+on:
+  push:
+    branches: [main]
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/verify-catalog.mjs
