@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 3,
-  "generated": "2026-12-05T13:02:42Z",
+  "sequence": 4,
+  "generated": "2026-12-05T13:03:00Z",
   "products": [
     {
       "id": "clips",
@@ -162,6 +162,62 @@
           "url": "https://github.com/jappersleffers4/Simpelfy-Releases/releases/download/audio-v1.1.1/Simpelfy-Audio_1.1.1_x64-setup.exe",
           "size": 3527569,
           "sha256": "fccdb279690ff04c9699c9d27e16da54f20a0987a3906676809658421ddd972f",
+          "arch": "x64",
+          "notes": {
+            "nl": "",
+            "en": ""
+          },
+          "min_hub": ""
+        }
+      }
+    },
+    {
+      "id": "transfer",
+      "name": "Simpelfy Transfer",
+      "tagline": {
+        "nl": "Transfer anything. Anywhere.",
+        "en": "Transfer anything. Anywhere."
+      },
+      "description": {
+        "nl": "Simpelfy Transfer verstuurt bestanden, foto's, video's, tekst en links tussen je Windows-pc en iPhone, direct en end-to-end versleuteld, zonder accounts.",
+        "en": "Simpelfy Transfer sends files, photos, videos, text and links between your Windows PC and iPhone, directly and end-to-end encrypted, without accounts."
+      },
+      "edition": "free",
+      "capabilities": [],
+      "status": "available",
+      "logo": "transfer",
+      "requirements": {
+        "min_build": 0,
+        "arch": [
+          "x64"
+        ]
+      },
+      "detect": {
+        "uninstall_key": "Simpelfy Transfer",
+        "main_exe": "Simpelfy.exe",
+        "publisher": "Project Simpelfy",
+        "app_id": "app.simpelfy.desktop",
+        "install_dir": "Simpelfy"
+      },
+      "installer": {
+        "kind": "nsis",
+        "flags": []
+      },
+      "lifecycle": {
+        "single_instance": true,
+        "quit": "none",
+        "background": "hidden"
+      },
+      "uninstall": {
+        "keeps_user_data": true
+      },
+      "releases": {
+        "stable": {
+          "version": "1.1.0",
+          "date": "2026-12-05",
+          "url": "https://github.com/jappersleffers4/Simpelfy-Releases/releases/download/transfer-v1.1.0/Simpelfy-Transfer_1.1.0_x64-setup.exe",
+          "size": 9036722,
+          "sha256": "6f24fceda5cfcf884097af336561716e1a5175141dd7b4e959d52043c93b3853",
           "arch": "x64",
           "notes": {
             "nl": "",
