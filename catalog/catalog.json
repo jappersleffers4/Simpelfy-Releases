@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "sequence": 1,
-  "generated": "2026-12-05T13:02:17Z",
+  "sequence": 2,
+  "generated": "2026-12-05T13:02:31Z",
   "products": [
     {
       "id": "clips",
@@ -50,6 +50,62 @@
           "url": "https://github.com/jappersleffers4/Simpelfy-Releases/releases/download/clips-v1.2.0/Simpelfy-Clips_1.2.0_x64-setup.exe",
           "size": 4545071,
           "sha256": "c17576449be300b7b7007f936554c3cea6bf5d37e24faf3e0d77ba3e6b312863",
+          "arch": "x64",
+          "notes": {
+            "nl": "",
+            "en": ""
+          },
+          "min_hub": ""
+        }
+      }
+    },
+    {
+      "id": "boost",
+      "name": "Simpelfy Boost",
+      "tagline": {
+        "nl": "Veilige, omkeerbare game booster.",
+        "en": "Safe, reversible game booster."
+      },
+      "description": {
+        "nl": "Simpelfy Boost herkent je games, voert alleen veilige en omkeerbare Windows-optimalisaties uit, meet je systeem en netwerk, en zet na het spelen alles terug.",
+        "en": "Simpelfy Boost recognises your games, applies only safe and reversible Windows optimisations, measures your system and network, and puts everything back after playing."
+      },
+      "edition": "free",
+      "capabilities": [],
+      "status": "available",
+      "logo": "boost",
+      "requirements": {
+        "min_build": 0,
+        "arch": [
+          "x64"
+        ]
+      },
+      "detect": {
+        "uninstall_key": "Simpelfy Boost",
+        "main_exe": "SimpelfyBoost.exe",
+        "publisher": "Project Simpelfy",
+        "app_id": "app.simpelfy.boost",
+        "install_dir": "Simpelfy Boost"
+      },
+      "installer": {
+        "kind": "nsis",
+        "flags": []
+      },
+      "lifecycle": {
+        "single_instance": true,
+        "quit": "quit_arg",
+        "background": "autostart"
+      },
+      "uninstall": {
+        "keeps_user_data": true
+      },
+      "releases": {
+        "stable": {
+          "version": "1.0.0",
+          "date": "2026-12-05",
+          "url": "https://github.com/jappersleffers4/Simpelfy-Releases/releases/download/boost-v1.0.0/Simpelfy-Boost_1.0.0_x64-setup.exe",
+          "size": 4197976,
+          "sha256": "8a0158ce56199f0e6be76fe715af3339628d9cefb0cd5d84903b4ce20e9fe9e6",
           "arch": "x64",
           "notes": {
             "nl": "",
