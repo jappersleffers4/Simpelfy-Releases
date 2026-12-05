@@ -1,7 +1,54 @@
 {
   "schema": 1,
-  "sequence": 4,
-  "generated": "2026-12-05T13:03:00Z",
+  "sequence": 5,
+  "generated": "2026-12-05T13:13:05Z",
+  "hub": {
+    "id": "hub",
+    "name": "Simpelfy Hub",
+    "tagline": {
+      "nl": "Alle Simpelfy-apps op één plek.",
+      "en": "Every Simpelfy app in one place."
+    },
+    "description": {
+      "nl": "Installeer, open, werk bij, repareer en verwijder de Simpelfy-apps vanaf één plek.",
+      "en": "Install, open, update, repair and remove the Simpelfy apps from one place."
+    },
+    "edition": "free",
+    "detect": {
+      "uninstall_key": "Simpelfy Hub",
+      "main_exe": "SimpelfyHub.exe",
+      "publisher": "Project Simpelfy",
+      "app_id": "app.simpelfy.hub",
+      "install_dir": "Simpelfy Hub"
+    },
+    "installer": {
+      "kind": "nsis",
+      "flags": []
+    },
+    "lifecycle": {
+      "single_instance": true,
+      "quit": "quit_arg",
+      "background": "background"
+    },
+    "uninstall": {
+      "keeps_user_data": true
+    },
+    "releases": {
+      "stable": {
+        "version": "1.0.0",
+        "date": "2026-12-05",
+        "url": "https://github.com/jappersleffers4/Simpelfy-Releases/releases/download/hub-v1.0.0/Simpelfy-Hub_1.0.0_x64-setup.exe",
+        "size": 3764534,
+        "sha256": "9f1e2298e048ab8321d200b1b949bf8232363a19a3e65efb312b4b403be7bb6f",
+        "arch": "x64",
+        "notes": {
+          "nl": "",
+          "en": ""
+        },
+        "min_hub": ""
+      }
+    }
+  },
   "products": [
     {
       "id": "clips",
