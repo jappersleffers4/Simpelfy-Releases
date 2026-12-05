@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "sequence": 1,
+  "generated": "2026-12-05T13:02:17Z",
+  "products": [
+    {
+      "id": "clips",
+      "name": "Simpelfy Clips",
+      "tagline": {
+        "nl": "Lichte instant replay voor games, desktop en capture cards.",
+        "en": "Light instant replay for games, desktop and capture cards."
+      },
+      "description": {
+        "nl": "Simpelfy Clips houdt met minimale belasting de laatste minuten van je game, desktop of capture card bij en slaat een clip op wanneer jij dat wilt. Alles blijft lokaal.",
+        "en": "Simpelfy Clips keeps the last minutes of your game, desktop or capture card with minimal load and saves a clip whenever you want. Everything stays local."
+      },
+      "edition": "free",
+      "capabilities": [],
+      "status": "available",
+      "logo": "clips",
+      "requirements": {
+        "min_build": 0,
+        "arch": [
+          "x64"
+        ]
+      },
+      "detect": {
+        "uninstall_key": "Simpelfy Clips",
+        "main_exe": "SimpelfyClips.exe",
+        "publisher": "Project Simpelfy",
+        "app_id": "app.simpelfy.clips",
+        "install_dir": "Simpelfy Clips"
+      },
+      "installer": {
+        "kind": "nsis",
+        "flags": []
+      },
+      "lifecycle": {
+        "single_instance": true,
+        "quit": "quit_arg",
+        "background": "autostart"
+      },
+      "uninstall": {
+        "keeps_user_data": true
+      },
+      "releases": {
+        "stable": {
+          "version": "1.2.0",
+          "date": "2026-12-05",
+          "url": "https://github.com/jappersleffers4/Simpelfy-Releases/releases/download/clips-v1.2.0/Simpelfy-Clips_1.2.0_x64-setup.exe",
+          "size": 4545071,
+          "sha256": "c17576449be300b7b7007f936554c3cea6bf5d37e24faf3e0d77ba3e6b312863",
+          "arch": "x64",
+          "notes": {
+            "nl": "",
+            "en": ""
+          },
+          "min_hub": ""
+        }
+      }
+    }
+  ]
+}
